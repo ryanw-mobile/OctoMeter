@@ -187,8 +187,6 @@ kotlin {
 
         commonTest.dependencies {
             implementation(kotlin("test"))
-            implementation(kotlin("test-common"))
-            implementation(kotlin("test-annotations-common"))
             implementation(libs.kotlinx.coroutines.test)
             implementation(libs.ktor.client.mock)
             implementation(libs.koin.test)
@@ -328,8 +326,8 @@ tasks.register<JacocoReport>("jacocoTestReportDebug") {
         // Excluded classes
         "**/*MembersInjector.class",
         "**/*Factory.class",
-        "**/data/source/local/*_Impl*.class",
-        "**/data/source/local/*Impl_Factory.class",
+        "**/data/source/local/**/*_Impl*.class",
+        "**/data/source/local/**/*Impl_Factory.class",
         "**/BR.class",
         "**/BuildConfig.class",
         "**/ComposableSingletons*.class",
