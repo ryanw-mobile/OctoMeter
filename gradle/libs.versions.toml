@@ -39,9 +39,9 @@ room = "2.8.5"
 ksp = "2.3.15"
 sqlite = "2.6.2"
 slf4j = "2.0.20"
-apollographql = "4.4.3"
+apollographql = "4.4.4"
 apollographqlMockServer = "0.3.1"
-apollographqlAdaptersCore = "0.7.0"
+apollographqlAdaptersCore = "0.8.0"
 testRules = "1.7.0"
 
 # App configurations, not dependencies
